@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Bibliothèque de Documents</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header> <button id="darkModeToggle"> ⚫Mode sombre </button>
+  <div class="logo">
+    <img src="Image/KKS.jpg" alt="KKS">
+  </div>
+
+  <div class="title">
+    <h1>Bibliothèque de Documents</h1>
+    <p>Accédez facilement aux Prédications / Documents</p>
+  </div>
+</header>
+
+<div class="container">
+
+<input type="text" id="search" placeholder="🔍 Rechercher un document...">
+
+<select id="category">
+<option value="all">📂 Toutes les catégories</option>
+<option value="predication">📖 Prédications</option>
+<option value="enseignement">📚 Enseignements</option>
+<option value="cours">🎓 Cours</option>
+<option value="rapport">📒 Rapports</option>
+</select>
+
+<div class="pdf-list">
+
+<div class="pdf-card" data-category="enseignement">
+<h3>📖 Comprendre la Bible</h3>
+<p><strong>Date :</strong> 29/12/2025</p>
+<p><strong>Enseignant :</strong> Rvd. Pasteur NGWEWA</p>
+<p><strong>Thème :</strong> De l'idée à la matérialisation</p>
+<p><strong>Lieu :</strong> Kolwezi</p>
+<p><strong>District :</strong> Lualaba</p>
+<p><strong>Paroisse :</strong> Ziona Tshamundenda</p>
+
+<div class="buttons">
+<a href="pdf/document1.pdf" target="_blank">📖 Lire</a>
+<a href="pdf/document1.pdf" download>⬇️ Télécharger</a>
+</div>
+</div>
+
+<div class="pdf-card" data-category="enseignement">
+<h3>📖 La puissance de l'esprit</h3>
+<p><strong>Date :</strong> 29/12/2026</p>
+<p><strong>Enseignant :</strong> Rvd. Pasteur NGWEWA</p>
+<p><strong>Thème :</strong> De l'idée à la matérialisation</p>
+<p><strong>Lieu :</strong> Kolwezi</p>
+<p><strong>District :</strong> Lualaba</p>
+<p><strong>Paroisse :</strong> Ziona Tshamundenda</p>
+
+<div class="buttons">
+<a href="pdf/journal.pdf" target="_blank">📖 Lire</a>
+<a href="pdf/journal.pdf" download>⬇️ Télécharger</a>
+</div>
+</div>
+
+<div class="pdf-card" data-category="cours">
+<h3>🎓 Cours d'algorithmique</h3>
+<p><strong>Auteur :</strong> Frère Paul</p>
+
+<div class="buttons">
+<a href="pdf/document2.pdf" target="_blank">📖 Lire</a>
+<a href="pdf/document2.pdf" download>⬇️ Télécharger</a>
+</div>
+</div>
+
+<div class="pdf-card" data-category="cours">
+<h3>🎓 Cours de Français</h3>
+<p><strong>Auteur :</strong> Frère Paul</p>
+
+<div class="buttons">
+<a href="pdf/Français.pdf" target="_blank">📖 Lire</a>
+<a href="pdf/Français.pdf" download>⬇️ Télécharger</a>
+</div>
+</div>
+
+<div class="pdf-card" data-category="cours">
+<h3>⚡ Cours de Physique</h3>
+<p><strong>Auteur :</strong> Frère David</p>
+<p><strong>Taille :</strong> 2 MB</p>
+
+<div class="buttons">
+<a href="pdf/document3.pdf" target="_blank">📖 Lire</a>
+<a href="pdf/document3.pdf" download>⬇️ Télécharger</a>
+</div>
+</div>
+
+</div>
+
+<h2>📤 Ajouter un document</h2>
+
+<input type="file" id="upload" accept="application/pdf">
+<input type="text" id="docName" placeholder="Nom du document">
+
+<button onclick="uploadPDF()">Ajouter</button>
+<button onclick="previewPDF('pdf/document1.pdf')">👁️ Aperçu</button>
+
+<hr>
+
+<h2>👁️ Aperçu du document</h2>
+<iframe id="preview" width="100%" height="500px"></iframe>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
